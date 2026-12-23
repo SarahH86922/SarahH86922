@@ -1,16 +1,20 @@
-## Hi there 👋
+# Yo, I'm SarahH86922
 
-<!--
-**SarahH86922/SarahH86922** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Writing about what I build
 
-Here are some ideas to get you started:
+> Hello — Mobile developer · Kotlin & Android · native Serbian, learning Dutch · dogs & board games
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🗣️ Speaks Indonesian & Thai
+- 🌱 Learning Hungarian and Thai
+- 🔭 Currently building a game prototype
+
+### Things I build with
+
+- TypeScript & React, SQL & PostgreSQL, HTML & CSS, Dart, Julia, C
+
+### Currently
+
+- 📚 Learning Kotlin and Scala
+- 🧪 Exploring Linux
